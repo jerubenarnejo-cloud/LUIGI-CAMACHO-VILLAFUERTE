@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NSTP Portfolio | Luigi Camacho Villafuerte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">NSTP <span>Portfolio</span></a>
+      <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="module1.html">M1</a></li>
+        <li><a href="module2.html">M2</a></li>
+        <li><a href="module3.html">M3</a></li>
+        <li><a href="module4.html">M4</a></li>
+        <li><a href="module5.html">M5</a></li>
+        <li><a href="module6.html">M6</a></li>
+        <li><a href="module7.html">M7</a></li>
+        <li><a href="module8.html">M8</a></li>
+        <li><a href="module9.html">M9</a></li>
+        <li><a href="module10.html">M10</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <img src="profile.jpg" alt="Luigi Camacho Villafuerte" class="profile-img">
+    <h1>Luigi Camacho Villafuerte</h1>
+    <p class="subtitle">NSTP 1 Portfolio Website</p>
+    <p>Institute of Computing • Davao del Norte State College<br>Academic Year 2026–2027, 1st Semester</p>
+    <span class="badge">10 Modules • Reflections • Nation-Building</span>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Welcome to My NSTP Portfolio</h2>
+      <p>This portfolio showcases my learning journey through the National Service Training Program. It contains summaries of key concepts from each module and personal reflections that connect classroom lessons to real-life citizenship, leadership, and community service.</p>
+      <p>As a Computing student, I believe technology and civic responsibility must work together. This website demonstrates both my understanding of NSTP concepts and my commitment to becoming a responsible Filipino citizen.</p>
+    </section>
+
+    <h2 style="text-align:center;color:var(--primary);margin:1.5rem 0 0.5rem;">The 10 Modules</h2>
+    <p style="text-align:center;color:var(--text-muted);margin-bottom:1.2rem;">Click any card to view the module content and my personal reflection.</p>
+
+    <div class="topic-cards">
+      <a href="module1.html" class="topic-card"><div class="icon">📜</div><h3>Module 1</h3><p>Introduction & Evolution of NSTP</p></a>
+      <a href="module2.html" class="topic-card"><div class="icon">⚖️</div><h3>Module 2</h3><p>The Bill of Rights</p></a>
+      <a href="module3.html" class="topic-card"><div class="icon">❤️</div><h3>Module 3</h3><p>Good Citizenship Values</p></a>
+      <a href="module4.html" class="topic-card"><div class="icon">👑</div><h3>Module 4</h3><p>Leadership and the Youth</p></a>
+      <a href="module5.html" class="topic-card"><div class="icon">🗳️</div><h3>Module 5</h3><p>Voter’s Citizenship Education</p></a>
+      <a href="module6.html" class="topic-card"><div class="icon">🚫</div><h3>Module 6</h3><p>Nature of Drugs & Drug Abuse</p></a>
+      <a href="module7.html" class="topic-card"><div class="icon">📘</div><h3>Module 7</h3><p>RA 9165 – Dangerous Drugs Act</p></a>
+      <a href="module8.html" class="topic-card"><div class="icon">🌪️</div><h3>Module 8</h3><p>Disaster Risk Reduction & Management</p></a>
+      <a href="module9.html" class="topic-card"><div class="icon">🌿</div><h3>Module 9</h3><p>Environmental Awareness & Protection</p></a>
+      <a href="module10.html" class="topic-card"><div class="icon">🤝</div><h3>Module 10</h3><p>Volunteerism</p></a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Luigi Camacho Villafuerte • NSTP 1 Portfolio • Davao del Norte State College</p>
+  </footer>
+  <script>
+    document.querySelectorAll('.nav-links a').forEach(l => l.addEventListener('click', () => document.querySelector('.nav-links').classList.remove('open')));
+  </script>
+</body>
+</html>
